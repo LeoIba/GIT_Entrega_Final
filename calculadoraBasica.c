@@ -82,5 +82,9 @@ void mostrar_menu()
 
 // Crear las demás funciones aquí
 
-
+//funcion multiplicacion
+int multiplicar(int a, int b)
+{
+    return a * b;
+}
 
