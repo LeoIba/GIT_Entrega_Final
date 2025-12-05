@@ -23,6 +23,8 @@ int main()
             scanf("%d", &num1);
             printf("Ingrese segundo numero: ");
             scanf("%d", &num2);
+            resultado = sumar(num1, num2);
+            printf("%d + %d = %d", num1, num2, resultado);
             break;
 
         case 2:
@@ -30,6 +32,8 @@ int main()
             scanf("%d", &num1);
             printf("Ingrese segundo numero: ");
             scanf("%d", &num2);
+            resultado = restar(num1, num2);
+            printf("%d - %d = %d", num1, num2, resultado);
             break;
 
         case 3:
@@ -88,5 +92,11 @@ float dividir(int a, int b){
 int multiplicar(int a, int b)
 {
     return a * b;
+}
+int sumar(int a, int b){
+    return a+b;
+}
+int restar(int a, int b){
+    return a-b;
 }
 
