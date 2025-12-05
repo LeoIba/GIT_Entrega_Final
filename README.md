@@ -6,9 +6,9 @@ Este proyecto consiste en el desarrollo colaborativo de una calculadora básica 
 
 ## 👥 Integrantes del Equipo
 
-- **Colaborador 1:** [Nombre]
-- **Colaborador 2:** [Nombre]
-- **Colaborador 3:** [Nombre]
+- **Colaborador 1:** Quiroga, Gabriel
+- **Colaborador 2:** Gil, Tomás
+- **Colaborador 3:** Ibañez Kermen, Leonardo
 
 
 ## 🔧 Funcionalidades Implementadas
@@ -20,7 +20,6 @@ Este proyecto consiste en el desarrollo colaborativo de una calculadora básica 
 - ✅ **División** 
 
 ### Desafíos Encontrados
-[Describir los principales desafíos que enfrentó el equipo y cómo los resolvieron]
-
+El Principal desafío a confrontar fue trabajar en conjunto, ya que no nos conociamos y debíamos comunicarnos para realizar una buena división de tareas, y para evitar conflicto de desarrollo
 ---
-**Fecha de Entrega:** [DD/MM/AAAA]
+**Fecha de Entrega:** 05/12/2025
